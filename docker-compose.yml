@@ -1,0 +1,12 @@
+version: '3'
+
+services:
+  excel-query:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data.db:/app/data.db
+      - ./uploads:/app/uploads
+    environment:
+      - FLASK_ENV=development
